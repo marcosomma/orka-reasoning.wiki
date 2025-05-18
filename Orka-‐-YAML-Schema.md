@@ -1,3 +1,7 @@
+# YAML Configuration Guide for OrKa
+
+This guide provides detailed examples and patterns for configuring different types of agents, nodes, and tools in your OrKa YAML configuration.
+
 ## Top-Level Fields
 | Field         | Type   | Required | Description                      |
 |---------------|--------|----------|----------------------------------|
@@ -38,11 +42,6 @@
   options: [a, b, c]
   queue: orka:classify
 ```
-
-# YAML Configuration Guide for OrKa
-
-This guide provides detailed examples and patterns for configuring different types of agents, nodes, and tools in your OrKa YAML configuration.
-
 ## Basic Structure
 
 Every OrKa YAML file has the same basic structure:
